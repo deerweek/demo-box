@@ -1,0 +1,6 @@
+{
+  "name": "Box: Open-Ecosystem Intent Router",
+  "description": "A 'no-app' cloud intent platform using MCP (Model Context Protocol). Route intents to cloud skills with a Spotlight-style interface and a dynamic marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
