@@ -1,0 +1,62 @@
+[
+  {
+    "id": "web-fetch",
+    "name": "Web Fetch",
+    "description": "Summarize pages, pull structured snippets, and turn web references into readable notes.",
+    "category": "Research",
+    "icon": "globe",
+    "mcpUrl": "/mcp/web-fetch",
+    "transport": "streamable-http",
+    "tags": [
+      "search",
+      "summary",
+      "research"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "github-research",
+    "name": "GitHub Research",
+    "description": "Inspect repositories, surface issue trends, and package repo context for follow-up work.",
+    "category": "Engineering",
+    "icon": "branch",
+    "mcpUrl": "/mcp/github-research",
+    "transport": "streamable-http",
+    "tags": [
+      "github",
+      "code",
+      "issues"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "city-briefing",
+    "name": "City Briefing",
+    "description": "Get weather, place picks, and quick travel notes for a city in one routed response.",
+    "category": "Travel",
+    "icon": "map",
+    "mcpUrl": "/mcp/city-briefing",
+    "transport": "streamable-http",
+    "tags": [
+      "travel",
+      "weather",
+      "places"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "calendar-planner",
+    "name": "Calendar Planner",
+    "description": "Turn a free-form task into a lightweight agenda, checklist, or meeting plan.",
+    "category": "Planning",
+    "icon": "calendar",
+    "mcpUrl": "/mcp/calendar-planner",
+    "transport": "streamable-http",
+    "tags": [
+      "planning",
+      "schedule",
+      "agenda"
+    ],
+    "enabled": true
+  }
+]

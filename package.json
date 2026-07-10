@@ -1,0 +1,19 @@
+{
+  "name": "box-v1",
+  "private": true,
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "start": "./scripts/start-box.sh",
+    "dev:api": "mkdir -p .cache/go-build && GOCACHE=\"$PWD/.cache/go-build\" go run ./cmd/boxd",
+    "dev:web": "npm --workspace web run dev",
+    "lint": "npm --workspace web run lint",
+    "test:go": "mkdir -p .cache/go-build && GOCACHE=\"$PWD/.cache/go-build\" go test ./...",
+    "test": "mkdir -p .cache/go-build && GOCACHE=\"$PWD/.cache/go-build\" go test ./... && npm --workspace web run test",
+    "build": "npm --workspace web run build",
+    "build:web": "npm --workspace web run build",
+    "test:web": "npm --workspace web run test",
+    "lint:web": "npm --workspace web run lint"
+  }
+}
